@@ -1,0 +1,357 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --bg-light: #f2f2f0;
+  --bg-dark: #2b2b2b;
+  --text-dark: #1a1a1a;
+  --text-light: #353535;
+  --muted: #8a8a8a;
+  --contributebg: #f0f0f0;
+  --container-max: 80rem;
+  --container-padding: clamp(2rem, 4vw, 3rem);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: var(--container-max);
+  padding-inline: var(--container-padding);
+  margin-inline: auto;
+}
+
+.nav {
+  padding: clamp(1rem, 2vw, 2rem) 0;
+}
+
+.nav-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: var(--text-light);
+  font-size: clamp(0.8rem, 1vw, 1.2rem);
+}
+.logo {
+  width: 20%;
+  height: 40%;
+}
+.logo img {
+  width: 100%;
+  height: 100%;
+}
+
+.hero {
+  padding: clamp(3rem, 8vw, 6rem) 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.hero-grid {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  gap: clamp(2rem, 6vw, 5rem);
+}
+
+.hero-text {
+  max-width: 60ch;
+}
+
+.hero-image {
+  flex: 0 0 clamp(200px, 30vw, 400px);
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 1rem;
+}
+
+.role {
+  margin-top: 0.5rem;
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+}
+
+.intro,
+.sub-intro {
+  margin-top: 1.5rem;
+  max-width: 46ch;
+  font-size: clamp(0.95rem, 1.2vw, 1rem);
+}
+
+.contributed {
+  background: var(--contributebg);
+  padding: clamp(2rem, 4vw, 3rem) 0;
+}
+
+.containerss {
+  max-width: var(--container-max);
+  padding-inline: var(--container-padding);
+  margin-inline: auto;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.contributed-title {
+  font-size: clamp(0.75rem, 1vw, 0.85rem);
+  letter-spacing: 0.08em;
+  margin-bottom: 2rem;
+}
+
+.contributed-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* 👈 key line */
+  align-items: center;
+  gap: clamp(2rem, 6vw, 4rem);
+}
+
+.contLogo {
+  height: clamp(20px, 2.5vw, 28px);
+  width: auto;
+  opacity: 0.75;
+  filter: grayscale(100%);
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.contLogo:hover {
+  opacity: 1;
+  filter: grayscale(0%);
+}
+.about {
+  padding: clamp(4rem, 8vw, 6rem) 0;
+}
+
+.about-grid {
+  display: flex;
+  gap: clamp(2rem, 6vw, 4rem);
+}
+
+.about-title {
+  font-size: clamp(0.75rem, 1vw, 0.85rem);
+  letter-spacing: 0.08em;
+}
+
+.about-text p {
+  max-width: 62ch;
+  margin-bottom: 1.5rem;
+}
+
+.work-dark {
+  background: var(--bg-dark);
+  color: var(--text-light);
+  padding: clamp(4rem, 8vw, 6rem) 0;
+  display: flex;
+  flex-direction: row;
+}
+.selectwork {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: clamp(2rem, 6vw, 4rem);
+}
+.work-dark .section-label {
+  font-size: clamp(0.75rem, 1vw, 0.85rem);
+  letter-spacing: 0.08em;
+  margin-bottom: clamp(2rem, 6vw, 3rem);
+  color: var(--bg-light);
+}
+
+.work-dark .left {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 6vw, 4rem);
+}
+
+.work-item {
+  max-width: 70ch;
+}
+
+.work-item h3 {
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  color: var(--contributebg);
+}
+
+.work-meta {
+  display: block;
+  margin: 0.5rem 0 1rem;
+  font-size: clamp(0.75rem, 1vw, 0.8rem);
+  color: var(--bg-light);
+}
+
+.work-item p {
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  color: var(--muted);
+}
+.design-systems {
+  padding: clamp(4rem, 8vw, 6rem) 0;
+}
+.systems {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: clamp(2rem, 6vw, 4rem);
+}
+.section-labels {
+  font-size: clamp(0.75rem, 1vw, 0.85rem);
+  letter-spacing: 0.08em;
+  margin-bottom: clamp(2rem, 6vw, 3rem);
+  color: var(--bg-dark);
+}
+
+.ds-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1.5rem, 4vw, 2rem);
+}
+
+.ds-card {
+  flex: 1 1 calc(50% - 2rem);
+  background: var(--contributebg);
+  padding: clamp(1.25rem, 4vw, 2rem);
+  border-radius: 0.5rem;
+}
+
+.ds-card h3 {
+  font-size: clamp(0.95rem, 1.2vw, 1.05rem);
+  margin-bottom: 0.75rem;
+}
+
+.ds-card p {
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  color: var(--text-light);
+}
+
+.work-stack {
+  margin-top: clamp(0.75rem, 2vw, 1rem);
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1rem, 4vw, 3rem);
+  font-size: clamp(0.75rem, 1vw, 0.8rem);
+  color: var(--contributebg);
+}
+
+.stats {
+  background: var(--bg-dark);
+  padding: clamp(3rem, 6vw, 5rem) 0;
+}
+
+.stats-grid {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: clamp(2rem, 6vw, 4rem);
+  text-align: center;
+}
+.stat strong {
+  display: block;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  color: var(--bg-light);
+}
+
+.stat span {
+  color: var(--muted);
+}
+.stack-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(2rem, 6vw, 4rem);
+  align-items: center;
+}
+
+.stackcard {
+  width: 24%;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 4vw, 2rem);
+  border-radius: 0.75rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.footer {
+  background: var(--bg-dark);
+  padding: clamp(1rem, 6vw, 3rem) 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  font-size: clamp(0.75rem, 1vw, 0.85rem);
+  color: var(--bg-light);
+}
+
+@media (max-width: 768px) {
+  .hero-grid,
+  .about-grid {
+    flex-direction: column;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+  .logo {
+    width: 30%;
+    height: 40%;
+  }
+  .logo img {
+    width: 100%;
+    height: 100%;
+  }
+  .selectwork {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(2rem, 6vw, 4rem);
+  }
+  .ds-card {
+    flex: 1 1 100%;
+    background: var(--contributebg);
+    padding: clamp(1.25rem, 4vw, 2rem);
+    border-radius: 0.5rem;
+  }
+  .stats-grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: clamp(2rem, 6vw, 4rem);
+    text-align: start;
+  }
+  .stack-grid {
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: clamp(1rem, 3vw, 2rem);
+    text-align: start;
+  }
+  .stackcard {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.5rem, 4vw, 2rem);
+    border-radius: 0.75rem;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  .systems {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: clamp(2rem, 6vw, 4rem);
+  }
+}
